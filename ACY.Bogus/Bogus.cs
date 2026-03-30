@@ -1,4 +1,6 @@
-﻿namespace ACY.Bogus;
+﻿using System;
+
+namespace ACY.Bogus;
 
 public interface IFaker
 {
