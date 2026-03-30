@@ -2,8 +2,20 @@
 
   <PropertyGroup>
     <TargetFramework>net8.0</TargetFramework>
-    <ImplicitUsings>enable</ImplicitUsings>
-    <Nullable>enable</Nullable>
+    <AssemblyName>ACY.Bogus</AssemblyName>
+    <RootNamespace>ACY.Bogus</RootNamespace>
+
+    <!-- NuGet Paket Bilgileri -->
+    <PackageId>ACY.Bogus</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Ali Can Yücel</Authors>
+    <Company>ACY</Company>
+    <Description>Fake data generator library inspired by Bogus. Provides IFaker interface and default implementation.</Description>
+    <PackageTags>Bogus;FakeData;Testing;Seed;Pattern</PackageTags>
+    <RepositoryUrl>https://github.com/alicanyucel/ACY.Bogus</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/alicanyucel/ACY.Bogus</PackageProjectUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
   </PropertyGroup>
 
 </Project>
